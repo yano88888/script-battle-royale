@@ -4,15 +4,17 @@ Minecraft統合版で、仲間と最後の1人になるまで競う非公式ア�
 
 ## ダウンロード
 
-**現在はソースコードのみ公開中です。遊ぶ人向けの `.mcaddon`（v1.11.2）は、実機での複数人テスト後に [Releases](https://github.com/yano88888/script-battle-royale/releases) で配布予定です。**
+**[v1.11.2 の .mcaddon をダウンロード](https://github.com/yano88888/script-battle-royale/releases/download/v1.11.2/ScriptBattleRoyale-1.11.2.mcaddon)**
+
+自動テストで仮想8人戦を確認済みです。実機での複数人テストは未実施です。
 
 GitHubの **Code → Download ZIP** は開発用です。Minecraftにはそのまま取り込めません。配布版で遊ぶ場合、Node.jsやPythonは不要です。
 
 ## Minecraftへの入れ方
 
-配布が始まったら、次の手順で取り込めます。
+ダウンロードしたファイルを、次の手順で取り込めます。
 
-1. **Releases → Assets** で `ScriptBattleRoyale-1.11.2.mcaddon` をダウンロードし、Minecraft統合版で開きます。
+1. 上のリンクから `ScriptBattleRoyale-1.11.2.mcaddon` をダウンロードし、Minecraft統合版で開きます。
 2. **このアドオン専用の新規ワールド**を作り、ビヘイビアーパックとリソースパックの両方で「スクリプト・バトルロイヤル」を有効にします。
 3. 招待制で、**ホストが最初にワールドへ入ってから**仲間を招待します。最初に入った人にアドオンの管理権限が付く仕様です。
 

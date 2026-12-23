@@ -1,6 +1,6 @@
 # 公開前チェック（v1.11.2）
 
-GitHubではソースコードを公開済みです。遊ぶ人向けの .mcaddon は、実機での複数人テスト後に Releases で配布予定です。
+ソースコードと [配布用 .mcaddon](https://github.com/yano88888/script-battle-royale/releases/tag/v1.11.2) は公開済みです。実機での複数人テストは未実施です。
 
 - **公開対象**：Behavior Pack、Resource Pack、テスト、素材の生成スクリプト、説明書。
 - **対象外**：開発PC専用のワールド更新スクリプト、バックアップ、ロールバック版、ログ、個人のワールド、依存ライブラリの作業キャッシュ。
