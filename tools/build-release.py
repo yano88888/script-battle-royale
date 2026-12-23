@@ -37,6 +37,8 @@ def build():
                 raise ValueError(f"Unexpected pack file: {relative}")
             entries.append((relative.as_posix(), path.read_bytes()))
         entries.append(("ASSET_NOTICES.md", (ROOT / "ASSET_NOTICES.md").read_bytes()))
+        if name == "BattleRoyale_RP":
+            entries.append(("MICROSOFT-DOCS-LICENSE.txt", (ROOT / "MICROSOFT-DOCS-LICENSE.txt").read_bytes()))
         if name == "BattleRoyale_BP":
             entries.append(("LICENSE.txt", (ROOT / "LICENSE").read_bytes()))
         packs.append((name + ".mcpack", zip_bytes(entries)))

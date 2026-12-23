@@ -6,7 +6,7 @@
 - AI生成物の扱いについては [OpenAI利用規約](https://openai.com/policies/terms-of-use/) を参照。生成元の確認は、第三者の権利不存在や独占的な権利を保証するものではありません。
 
 ## 3Dモデル・Minecraftのデータ
-- 6つの武器モデルは [公式Attachable資料](https://learn.microsoft.com/en-us/minecraft/creator/documents/attachables) のプレイヤーへの取り付け方式を参照しています。プレイヤー側の部分は各7個のボーンの名前・親子関係・ピボットだけで、プレイヤーのメッシュは含めていません。この参照部分を本作独自のライセンスで許諾するものではありません。
+- 武器モデル6点の形状は本作向けに作成。手持ち表示の補助骨格は [Microsoft Learn: Using Attachables](https://learn.microsoft.com/en-us/minecraft/creator/documents/attachables#attaching-by-copying-bones) の方式を使っています。腕・手の接続名、親子関係、基準座標など、資料のJSON例と一致する記述については、[公式資料のコード用MIT許諾文](https://github.com/MicrosoftDocs/minecraft-creator/blob/67bfd04e123e2b55213520e7e255ebde67053067/LICENSE-CODE) を [MICROSOFT-DOCS-LICENSE.txt](MICROSOFT-DOCS-LICENSE.txt) に同梱しています。この表示は確認できた資料の例に対するもので、補助骨格7本すべてが同一の資料から来たことや、Minecraft本体・バニラ素材がMITであることを示すものではありません。プレイヤー本体のメッシュは含めていません。
 - 既存ブロックや効果音はゲーム内の識別子で利用しています。検査した配布候補はBP/RPの66ファイルで、Minecraft本体、既存ワールド、バニラパック一式、開発用の依存パッケージは同梱しません。
 - Mojangの [Bedrock公式サンプル](https://github.com/Mojang/bedrock-samples/blob/main/LICENSE.md) と [Microsoftのサンプル](https://github.com/microsoft/minecraft-samples/blob/main/LICENSE) は同一条件ではありません。将来サンプル本体を取り込む場合は、対象ファイルの出典と条件を記録してください。
 
