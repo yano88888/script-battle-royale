@@ -1,0 +1,39 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:item": {
+    "description": {
+      "identifier": "br:frost_wand",
+      "menu_category": {
+        "category": "equipment"
+      }
+    },
+    "components": {
+      "minecraft:display_name": {
+        "value": "§3§l霜晶杖§r"
+      },
+      "minecraft:icon": {
+        "textures": {
+          "default": "br_frost_wand"
+        }
+      },
+      "minecraft:hand_equipped": true,
+      "minecraft:max_stack_size": 1,
+      "minecraft:damage": 2,
+      "minecraft:durability": {
+        "max_durability": 700
+      },
+      "minecraft:cooldown": {
+        "category": "br_frost_wand",
+        "duration": 0.8
+      },
+      "minecraft:use_animation": "bow",
+      "minecraft:use_modifiers": {
+        "use_duration": 0.1,
+        "movement_modifier": 0.9
+      },
+      "minecraft:glint": true,
+      "minecraft:rarity": "rare",
+      "br:projectile_weapon": {}
+    }
+  }
+}

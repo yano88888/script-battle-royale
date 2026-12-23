@@ -1,0 +1,38 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "スクリプト・バトルロイヤル",
+    "description": "Stable Script APIで動作するマルチプレイヤー向けバトルロイヤル",
+    "uuid": "9c08df93-41b0-4c39-a030-27384e8c7a53",
+    "version": [1, 11, 2],
+    "min_engine_version": [1, 21, 130]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "ed4793f1-1091-4b02-98cf-e92ac3383dfe",
+      "version": [1, 11, 2]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "entry": "scripts/main.js",
+      "uuid": "89060f1a-6b1a-46f3-b4ae-e88aa3884742",
+      "version": [1, 11, 2]
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.10.0"
+    },
+    {
+      "module_name": "@minecraft/server-ui",
+      "version": "2.2.0"
+    }
+  ],
+  "metadata": {
+    "authors": ["Codex"],
+    "product_type": "addon"
+  }
+}

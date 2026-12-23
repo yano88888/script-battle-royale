@@ -1,0 +1,41 @@
+{
+  "format_version": "1.20.30",
+  "minecraft:attachable": {
+    "description": {
+      "identifier": "br:solar_greatblade",
+      "item": {
+        "br:solar_greatblade": "query.is_owner_identifier_any('minecraft:player')"
+      },
+      "materials": {
+        "default": "entity_emissive",
+        "enchanted": "entity_alphatest_glint"
+      },
+      "textures": {
+        "default": "textures/entity/br_solar_greatblade_3d",
+        "enchanted": "textures/misc/enchanted_item_glint"
+      },
+      "geometry": {
+        "default": "geometry.br.solar_greatblade"
+      },
+      "animations": {
+        "hold_first_person": "animation.br.solar_greatblade.hold_first_person",
+        "hold_third_person": "animation.br.solar_greatblade.hold_third_person",
+        "attack_first_person": "animation.br.solar_greatblade.attack_first_person",
+        "attack_third_person": "animation.br.solar_greatblade.attack_third_person",
+        "charge_first_person": "animation.br.solar_greatblade.charge_first_person",
+        "charge_third_person": "animation.br.solar_greatblade.charge_third_person"
+      },
+      "scripts": {
+        "animate": [
+          { "hold_first_person": "context.is_first_person == 1.0" },
+          { "hold_third_person": "context.is_first_person == 0.0" },
+          { "attack_first_person": "context.is_first_person == 1.0 && (variable.attack_time ?? 0.0) > 0.0" },
+          { "attack_third_person": "context.is_first_person == 0.0 && (variable.attack_time ?? 0.0) > 0.0" },
+          { "charge_first_person": "context.is_first_person == 1.0 && query.is_sneaking" },
+          { "charge_third_person": "context.is_first_person == 0.0 && query.is_sneaking" }
+        ]
+      },
+      "render_controllers": ["controller.render.item_default"]
+    }
+  }
+}

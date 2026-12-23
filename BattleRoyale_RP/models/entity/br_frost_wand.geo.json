@@ -1,0 +1,71 @@
+{
+  "format_version": "1.16.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.br.frost_wand",
+        "texture_width": 64,
+        "texture_height": 64,
+        "visible_bounds_width": 5,
+        "visible_bounds_height": 5,
+        "visible_bounds_offset": [0, 1.5, 0]
+      },
+      "bones": [
+        { "name": "root", "pivot": [0, 0, 0] },
+        { "name": "waist", "parent": "root", "pivot": [0, 12, 0] },
+        { "name": "body", "parent": "waist", "pivot": [0, 24, 0] },
+        { "name": "rightArm", "parent": "body", "pivot": [-5, 22, 0] },
+        { "name": "rightItem", "parent": "rightArm", "pivot": [-6, 15, 1] },
+        { "name": "leftArm", "parent": "body", "pivot": [5, 22, 0] },
+        { "name": "leftItem", "parent": "leftArm", "pivot": [6, 15, 1] },
+        {
+          "name": "hand_anchor",
+          "parent": "rightItem",
+          "pivot": [0, 11, -6],
+          "rotation": [125, 0, 0]
+        },
+        {
+          "name": "weapon_root",
+          "parent": "hand_anchor",
+          "pivot": [0, 16, -6],
+          "cubes": [
+            { "origin": [-1.25, 5, -7.25], "size": [2.5, 12, 2.5], "uv": [0, 0] },
+            { "origin": [-1, 16, -7], "size": [2, 20, 2], "uv": [16, 0] },
+            { "origin": [-2.25, 14.5, -8.25], "size": [4.5, 3, 4.5], "uv": [24, 0] },
+            { "origin": [-2.5, 34, -8.5], "size": [5, 5, 5], "uv": [32, 0] }
+          ]
+        },
+        {
+          "name": "crystal",
+          "parent": "weapon_root",
+          "pivot": [0, 42, -6],
+          "rotation": [0, 0, 45],
+          "cubes": [
+            { "origin": [-3, 38, -9], "size": [6, 8, 6], "uv": [0, 24] },
+            { "origin": [-1.75, 45, -7.75], "size": [3.5, 5, 3.5], "uv": [24, 24] },
+            { "origin": [-5, 40, -7.5], "size": [10, 2, 3], "uv": [32, 24] }
+          ]
+        },
+        {
+          "name": "glow",
+          "parent": "weapon_root",
+          "pivot": [0, 31, -8],
+          "cubes": [
+            { "origin": [-0.45, 17, -7.45], "size": [0.9, 18, 0.4], "uv": [0, 40] },
+            { "origin": [-2.5, 39, -9.2], "size": [5, 6, 0.5], "uv": [16, 48] }
+          ]
+        },
+        {
+          "name": "back_charm",
+          "parent": "body",
+          "pivot": [0, 19, 3],
+          "rotation": [0, 0, -25],
+          "cubes": [
+            { "origin": [-2.5, 14, 2], "size": [5, 8, 3], "uv": [32, 0] },
+            { "origin": [-1.5, 20, 1.5], "size": [3, 5, 4], "uv": [24, 24] }
+          ]
+        }
+      ]
+    }
+  ]
+}

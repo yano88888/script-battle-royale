@@ -1,0 +1,24 @@
+{
+  "resource_pack_name": "script_battle_royale_items",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "br_void_katana": {
+      "textures": "textures/items/br_void_katana"
+    },
+    "br_solar_greatblade": {
+      "textures": "textures/items/br_solar_greatblade"
+    },
+    "br_storm_chain_spear": {
+      "textures": "textures/items/br_storm_chain_spear"
+    },
+    "br_storm_repeater": {
+      "textures": "textures/items/br_storm_repeater"
+    },
+    "br_ember_cannon": {
+      "textures": "textures/items/br_ember_cannon"
+    },
+    "br_frost_wand": {
+      "textures": "textures/items/br_frost_wand"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "minecraft-bedrock-script-battle-royale",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node tests/validate.mjs && node tests/vault.mjs && node tests/hud.mjs && node tests/multiplayer.mjs && tsc -p jsconfig.json",
+    "typecheck": "tsc -p jsconfig.json"
+  },
+  "devDependencies": {
+    "@minecraft/server": "2.10.0",
+    "@minecraft/server-ui": "2.2.0",
+    "@minecraft/vanilla-data": "1.26.52",
+    "typescript": "7.0.2"
+  }
+}

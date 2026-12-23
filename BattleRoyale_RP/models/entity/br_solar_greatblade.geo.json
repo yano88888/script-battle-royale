@@ -1,0 +1,119 @@
+{
+  "format_version": "1.16.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.br.solar_greatblade",
+        "texture_width": 64,
+        "texture_height": 64,
+        "visible_bounds_width": 6,
+        "visible_bounds_height": 6,
+        "visible_bounds_offset": [0, 1.5, 0]
+      },
+      "bones": [
+        {
+          "name": "root",
+          "pivot": [0, 0, 0]
+        },
+        {
+          "name": "waist",
+          "parent": "root",
+          "pivot": [0, 12, 0]
+        },
+        {
+          "name": "body",
+          "parent": "waist",
+          "pivot": [0, 24, 0]
+        },
+        {
+          "name": "rightArm",
+          "parent": "body",
+          "pivot": [-5, 22, 0]
+        },
+        {
+          "name": "rightItem",
+          "parent": "rightArm",
+          "pivot": [-6, 15, 1]
+        },
+        {
+          "name": "leftArm",
+          "parent": "body",
+          "pivot": [5, 22, 0]
+        },
+        {
+          "name": "leftItem",
+          "parent": "leftArm",
+          "pivot": [6, 15, 1]
+        },
+        {
+          "name": "hand_anchor",
+          "parent": "rightItem",
+          "pivot": [0, 10, -6],
+          "rotation": [125, 0, 0]
+        },
+        {
+          "name": "weapon_root",
+          "parent": "hand_anchor",
+          "pivot": [0, 17, -6],
+          "cubes": [
+            { "origin": [-1.5, 4, -7.5], "size": [3, 12, 3], "uv": [0, 0] },
+            { "origin": [-2, 2, -8], "size": [4, 2, 4], "uv": [16, 0] },
+            { "origin": [-7, 16, -8], "size": [14, 2, 4], "uv": [24, 0] },
+            { "origin": [-3, 18, -7.75], "size": [6, 4, 3.5], "uv": [16, 0] },
+            { "origin": [-3.5, 22, -7.5], "size": [7, 17, 3], "uv": [0, 16] },
+            { "origin": [-4.5, 28, -7.25], "size": [1, 10, 2.5], "uv": [24, 16] }
+          ]
+        },
+        {
+          "name": "blade_crown",
+          "parent": "weapon_root",
+          "pivot": [0, 39, -6],
+          "cubes": [
+            { "origin": [-4.5, 38, -7.4], "size": [9, 9, 2.8], "uv": [0, 16] },
+            { "origin": [-3, 47, -7.2], "size": [6, 7, 2.4], "uv": [0, 16] },
+            { "origin": [-1.5, 54, -7], "size": [3, 4, 2], "uv": [8, 16] }
+          ]
+        },
+        {
+          "name": "left_flare",
+          "parent": "weapon_root",
+          "pivot": [-3, 34, -6],
+          "rotation": [0, 0, -25],
+          "cubes": [
+            { "origin": [-7, 32, -7], "size": [5, 2, 2], "uv": [32, 0] }
+          ]
+        },
+        {
+          "name": "right_flare",
+          "parent": "weapon_root",
+          "pivot": [3, 34, -6],
+          "rotation": [0, 0, 25],
+          "cubes": [
+            { "origin": [2, 32, -7], "size": [5, 2, 2], "uv": [32, 0] }
+          ]
+        },
+        {
+          "name": "glow",
+          "parent": "weapon_root",
+          "pivot": [0, 34, -8],
+          "cubes": [
+            { "origin": [-1, 22, -7.85], "size": [2, 25, 0.3], "uv": [24, 16] },
+            { "origin": [-1.5, 48, -7.6], "size": [3, 6, 0.25], "uv": [28, 16] }
+          ]
+        },
+        {
+          "name": "back_harness",
+          "parent": "body",
+          "pivot": [0, 20, 3],
+          "rotation": [0, 0, -43],
+          "cubes": [
+            { "origin": [-2.5, 0, 1.5], "size": [5, 42, 4], "uv": [40, 16] },
+            { "origin": [-4, 3, 1], "size": [8, 2, 5], "uv": [32, 0] },
+            { "origin": [-4, 35, 1], "size": [8, 2, 5], "uv": [32, 0] },
+            { "origin": [-3.5, 18, 1], "size": [7, 2, 5], "uv": [0, 56] }
+          ]
+        }
+      ]
+    }
+  ]
+}

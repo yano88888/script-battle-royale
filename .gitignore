@@ -1,0 +1,12 @@
+/node_modules/
+/dist/
+/backups/
+*.log
+*.mcaddon
+*.mcpack
+*.mcworld
+*.zip
+.env
+.env.*
+.DS_Store
+Thumbs.db

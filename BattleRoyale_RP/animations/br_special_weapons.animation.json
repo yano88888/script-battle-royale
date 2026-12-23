@@ -1,0 +1,233 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.br.void_katana.hold_first_person": {
+      "loop": true,
+      "bones": {
+        "hand_anchor": { "rotation": [-6, 0, -6], "position": [-6, 3, 7], "scale": 0.44 },
+        "sheath_root": { "scale": 0 }
+      }
+    },
+    "animation.br.void_katana.hold_third_person": {
+      "loop": true,
+      "bones": {
+        "hand_anchor": { "rotation": [0, 0, -2], "position": [-6, 3, 7], "scale": 0.44 },
+        "sheath_root": { "scale": 0.63 }
+      }
+    },
+    "animation.br.void_katana.attack_first_person": {
+      "loop": true,
+      "bones": {
+        "weapon_root": {
+          "rotation": ["-35.0 * math.sin((variable.attack_time ?? 0.0) * 180.0)", "55.0 * math.sin((variable.attack_time ?? 0.0) * 180.0)", "-22.0 * math.sin((variable.attack_time ?? 0.0) * 180.0)"],
+          "position": ["-2.0 * math.sin((variable.attack_time ?? 0.0) * 180.0)", 0, "-3.0 * math.sin((variable.attack_time ?? 0.0) * 180.0)"]
+        }
+      }
+    },
+    "animation.br.void_katana.attack_third_person": {
+      "loop": true,
+      "bones": {
+        "weapon_root": { "rotation": [0, "70.0 * math.sin((variable.attack_time ?? 0.0) * 180.0)", "-35.0 * math.sin((variable.attack_time ?? 0.0) * 180.0)"] }
+      }
+    },
+    "animation.br.void_katana.charge_first_person": {
+      "loop": true,
+      "bones": {
+        "weapon_root": { "rotation": [-12, 6, 12], "position": [-1, 1, 1] },
+        "glow": { "scale": ["1.0 + math.sin(query.life_time * 720.0) * 0.12", "1.0 + math.sin(query.life_time * 720.0) * 0.12", "1.0 + math.sin(query.life_time * 720.0) * 0.12"] }
+      }
+    },
+    "animation.br.void_katana.charge_third_person": {
+      "loop": true,
+      "bones": {
+        "weapon_root": { "rotation": [-25, -15, 30], "position": [0, 1, 0] },
+        "glow": { "scale": ["1.0 + math.sin(query.life_time * 720.0) * 0.12", "1.0 + math.sin(query.life_time * 720.0) * 0.12", "1.0 + math.sin(query.life_time * 720.0) * 0.12"] }
+      }
+    },
+
+    "animation.br.solar_greatblade.hold_first_person": {
+      "loop": true,
+      "bones": {
+        "hand_anchor": { "rotation": [-8, 0, -7], "position": [-6, 5, 7], "scale": 0.32 },
+        "back_harness": { "scale": 0 }
+      }
+    },
+    "animation.br.solar_greatblade.hold_third_person": {
+      "loop": true,
+      "bones": {
+        "hand_anchor": { "rotation": [0, 0, -3], "position": [-6, 5, 7], "scale": 0.34 },
+        "back_harness": { "scale": 0.52 }
+      }
+    },
+    "animation.br.solar_greatblade.attack_first_person": {
+      "loop": true,
+      "bones": {
+        "weapon_root": {
+          "rotation": ["-52.0 * math.sin((variable.attack_time ?? 0.0) * 180.0)", "35.0 * math.sin((variable.attack_time ?? 0.0) * 180.0)", "-48.0 * math.sin((variable.attack_time ?? 0.0) * 180.0)"],
+          "position": [0, "-2.0 * math.sin((variable.attack_time ?? 0.0) * 180.0)", "-4.0 * math.sin((variable.attack_time ?? 0.0) * 180.0)"]
+        }
+      }
+    },
+    "animation.br.solar_greatblade.attack_third_person": {
+      "loop": true,
+      "bones": {
+        "weapon_root": { "rotation": ["-65.0 * math.sin((variable.attack_time ?? 0.0) * 180.0)", 0, "-36.0 * math.sin((variable.attack_time ?? 0.0) * 180.0)"] }
+      }
+    },
+    "animation.br.solar_greatblade.charge_first_person": {
+      "loop": true,
+      "bones": {
+        "weapon_root": { "rotation": [-18, 0, 18], "position": [-1, 2, 1] },
+        "glow": { "scale": ["1.0 + math.sin(query.life_time * 540.0) * 0.16", "1.0 + math.sin(query.life_time * 540.0) * 0.16", "1.0 + math.sin(query.life_time * 540.0) * 0.16"] }
+      }
+    },
+    "animation.br.solar_greatblade.charge_third_person": {
+      "loop": true,
+      "bones": {
+        "weapon_root": { "rotation": [-35, 0, 38], "position": [0, 2, 0] },
+        "glow": { "scale": ["1.0 + math.sin(query.life_time * 540.0) * 0.16", "1.0 + math.sin(query.life_time * 540.0) * 0.16", "1.0 + math.sin(query.life_time * 540.0) * 0.16"] }
+      }
+    },
+
+    "animation.br.storm_chain_spear.hold_first_person": {
+      "loop": true,
+      "bones": {
+        "hand_anchor": { "rotation": [-4, 0, -5], "position": [-6, 4, 7], "scale": 0.33 },
+        "back_rack": { "scale": 0 }
+      }
+    },
+    "animation.br.storm_chain_spear.hold_third_person": {
+      "loop": true,
+      "bones": {
+        "hand_anchor": { "rotation": [0, 0, -2], "position": [-6, 4, 7], "scale": 0.34 },
+        "back_rack": { "scale": 0.48 }
+      }
+    },
+    "animation.br.storm_chain_spear.attack_first_person": {
+      "loop": true,
+      "bones": {
+        "weapon_root": {
+          "rotation": ["-18.0 * math.sin((variable.attack_time ?? 0.0) * 180.0)", 0, "12.0 * math.sin((variable.attack_time ?? 0.0) * 180.0)"],
+          "position": [0, "5.0 * math.sin((variable.attack_time ?? 0.0) * 180.0)", "-8.0 * math.sin((variable.attack_time ?? 0.0) * 180.0)"]
+        },
+        "chain": { "rotation": [0, 0, "35.0 * math.sin((variable.attack_time ?? 0.0) * 360.0)"] }
+      }
+    },
+    "animation.br.storm_chain_spear.attack_third_person": {
+      "loop": true,
+      "bones": {
+        "weapon_root": { "rotation": ["-28.0 * math.sin((variable.attack_time ?? 0.0) * 180.0)", 0, "18.0 * math.sin((variable.attack_time ?? 0.0) * 180.0)"], "position": [0, "6.0 * math.sin((variable.attack_time ?? 0.0) * 180.0)", 0] },
+        "chain": { "rotation": [0, 0, "45.0 * math.sin((variable.attack_time ?? 0.0) * 360.0)"] }
+      }
+    },
+    "animation.br.storm_chain_spear.charge_first_person": {
+      "loop": true,
+      "bones": {
+        "weapon_root": { "rotation": [-6, 0, 16], "position": [-1, 1, 2] },
+        "chain": { "rotation": [0, 0, "12.0 * math.sin(query.life_time * 540.0)"] },
+        "glow": { "scale": ["1.0 + math.sin(query.life_time * 720.0) * 0.14", "1.0 + math.sin(query.life_time * 720.0) * 0.14", "1.0 + math.sin(query.life_time * 720.0) * 0.14"] }
+      }
+    },
+    "animation.br.storm_chain_spear.charge_third_person": {
+      "loop": true,
+      "bones": {
+        "weapon_root": { "rotation": [-15, 0, 22], "position": [0, 1, 0] },
+        "chain": { "rotation": [0, 0, "12.0 * math.sin(query.life_time * 540.0)"] },
+        "glow": { "scale": ["1.0 + math.sin(query.life_time * 720.0) * 0.14", "1.0 + math.sin(query.life_time * 720.0) * 0.14", "1.0 + math.sin(query.life_time * 720.0) * 0.14"] }
+      }
+    },
+
+    "animation.br.storm_repeater.hold_first_person": {
+      "loop": true,
+      "bones": {
+        "hand_anchor": { "rotation": [-5, 0, -6], "position": [-6, 3, 7], "scale": 0.34 },
+        "power_pack": { "scale": 0 },
+        "glow": { "scale": ["1.0 + math.sin(query.life_time * 720.0) * 0.05", "1.0 + math.sin(query.life_time * 720.0) * 0.05", "1.0 + math.sin(query.life_time * 720.0) * 0.05"] }
+      }
+    },
+    "animation.br.storm_repeater.hold_third_person": {
+      "loop": true,
+      "bones": {
+        "hand_anchor": { "rotation": [0, 0, -2], "position": [-6, 3, 7], "scale": 0.34 },
+        "power_pack": { "scale": 0.55 },
+        "glow": { "scale": ["1.0 + math.sin(query.life_time * 720.0) * 0.05", "1.0 + math.sin(query.life_time * 720.0) * 0.05", "1.0 + math.sin(query.life_time * 720.0) * 0.05"] }
+      }
+    },
+    "animation.br.storm_repeater.fire_first_person": {
+      "loop": true,
+      "bones": {
+        "weapon_root": { "rotation": [-9, 0, 0], "position": [0, -3, 1] },
+        "bow_limbs": { "scale": [0.92, 1.0, 1.0] }
+      }
+    },
+    "animation.br.storm_repeater.fire_third_person": {
+      "loop": true,
+      "bones": {
+        "weapon_root": { "rotation": [-6, 0, 0], "position": [0, -2, 1] },
+        "bow_limbs": { "scale": [0.94, 1.0, 1.0] }
+      }
+    },
+
+    "animation.br.ember_cannon.hold_first_person": {
+      "loop": true,
+      "bones": {
+        "hand_anchor": { "rotation": [-7, 0, -7], "position": [-6, 4, 7], "scale": 0.3 },
+        "back_cell": { "scale": 0 },
+        "glow": { "scale": ["1.0 + math.sin(query.life_time * 480.0) * 0.08", "1.0 + math.sin(query.life_time * 480.0) * 0.08", "1.0 + math.sin(query.life_time * 480.0) * 0.08"] }
+      }
+    },
+    "animation.br.ember_cannon.hold_third_person": {
+      "loop": true,
+      "bones": {
+        "hand_anchor": { "rotation": [0, 0, -3], "position": [-6, 4, 7], "scale": 0.31 },
+        "back_cell": { "scale": 0.52 },
+        "glow": { "scale": ["1.0 + math.sin(query.life_time * 480.0) * 0.08", "1.0 + math.sin(query.life_time * 480.0) * 0.08", "1.0 + math.sin(query.life_time * 480.0) * 0.08"] }
+      }
+    },
+    "animation.br.ember_cannon.fire_first_person": {
+      "loop": true,
+      "bones": {
+        "weapon_root": { "rotation": [-14, 0, 0], "position": [0, -4, 1] },
+        "glow": { "scale": 1.18 }
+      }
+    },
+    "animation.br.ember_cannon.fire_third_person": {
+      "loop": true,
+      "bones": {
+        "weapon_root": { "rotation": [-11, 0, 0], "position": [0, -3, 1] },
+        "glow": { "scale": 1.15 }
+      }
+    },
+
+    "animation.br.frost_wand.hold_first_person": {
+      "loop": true,
+      "bones": {
+        "hand_anchor": { "rotation": [-4, 0, -5], "position": [-6, 4, 7], "scale": 0.32 },
+        "back_charm": { "scale": 0 },
+        "crystal": { "rotation": [0, "query.life_time * 45.0", 45] }
+      }
+    },
+    "animation.br.frost_wand.hold_third_person": {
+      "loop": true,
+      "bones": {
+        "hand_anchor": { "rotation": [0, 0, -2], "position": [-6, 4, 7], "scale": 0.33 },
+        "back_charm": { "scale": 0.56 },
+        "crystal": { "rotation": [0, "query.life_time * 45.0", 45] }
+      }
+    },
+    "animation.br.frost_wand.fire_first_person": {
+      "loop": true,
+      "bones": {
+        "weapon_root": { "rotation": [-8, 0, 7], "position": [0, -2, 1] },
+        "crystal": { "scale": 1.2 }
+      }
+    },
+    "animation.br.frost_wand.fire_third_person": {
+      "loop": true,
+      "bones": {
+        "weapon_root": { "rotation": [-6, 0, 5], "position": [0, -1, 1] },
+        "crystal": { "scale": 1.16 }
+      }
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "スクリプト・バトルロイヤル リソース",
+    "description": "追加武器の専用アイコンと表示素材",
+    "uuid": "4d5620d3-446b-4a11-a0db-1ac9e4aa75a8",
+    "pack_scope": "world",
+    "version": [1, 11, 2],
+    "min_engine_version": [1, 21, 130]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "description": "スクリプト・バトルロイヤル追加武器リソース",
+      "uuid": "4b24d664-7762-445e-b432-6cfc113f3483",
+      "version": [1, 11, 2]
+    }
+  ],
+  "metadata": {
+    "authors": ["Codex"],
+    "product_type": "addon"
+  }
+}
