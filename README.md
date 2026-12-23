@@ -6,10 +6,6 @@ Minecraft統合版で、仲間と最後の1人になるまで競う非公式ア�
 
 **[v1.11.2 の .mcaddon をダウンロード](https://github.com/yano88888/script-battle-royale/releases/download/v1.11.2/ScriptBattleRoyale-1.11.2.mcaddon)**
 
-自動テストで仮想8人戦を確認済みです。実機での複数人テストは未実施です。
-
-GitHubの **Code → Download ZIP** は開発用です。Minecraftにはそのまま取り込めません。配布版で遊ぶ場合、Node.jsやPythonは不要です。
-
 ## Minecraftへの入れ方
 
 ダウンロードしたファイルを、次の手順で取り込めます。
